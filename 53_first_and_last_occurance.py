@@ -1,5 +1,23 @@
 
 
+'''
+Title: First and Last Occurrence
+Description: Given a sorted array and a target, return the indices of its first and last occurrences, or [-1, -1] when it is absent.
+
+test Cases:
+    # nums = [5, 7, 7, 8, 8, 10], target = 8 -> [3, 4]
+    # nums = [5, 7, 7, 8, 8, 10], target = 6 -> [-1, -1]
+    # nums = [2, 2, 2], target = 2 -> [0, 2]
+
+Approaches:
+1. Linear Search:
+    - Traverse the array, recording the first and most recent matching indices.
+2. Bound Searches:
+    - Find the lower bound and upper bound, then use them to derive the first and last indices.
+3. Two Binary Searches:
+    - Search separately for the first occurrence and the last occurrence.
+'''
+
 class LinearSearch:
     def searchRange(self, nums, target):
         # Initialize variables to store first and last occurrences

@@ -1,5 +1,22 @@
 
 
+'''
+Title: Find How Many Times an Array Is Rotated
+Description: Given a rotated sorted array of distinct values, return the number of left rotations. This equals the index of the minimum element.
+
+test Cases:
+    # nums = [4, 5, 6, 7, 0, 1, 2, 3] -> 4
+    # nums = [1, 2, 3, 4, 5, 6, 7, 0] -> 7
+    # nums = [1, 2, 3, 4] -> 0
+
+Approaches:
+1. Linear Scan:
+    - Find and return the index of the smallest value.
+2. Binary Search:
+    - Use the sorted halves to narrow the search to the minimum element.
+    - Return the index of that minimum, which gives the rotation count.
+'''
+
 class BruteForce:
     """ Function to find the number of
         rotations in a rotated sorted array """

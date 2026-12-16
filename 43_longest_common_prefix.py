@@ -1,5 +1,23 @@
 
 
+'''
+Title: Longest Common Prefix
+Description: Given a list of strings, return the longest prefix shared by every string, or an empty string if no common prefix exists.
+
+test Cases:
+    # strs = ["flower", "flow", "flight"] -> "fl"
+    # strs = ["dog", "racecar", "car"] -> ""
+    # strs = ["alone"] -> "alone"
+
+Approaches:
+1. Sort and Compare:
+    - Sort the strings lexicographically.
+    - Compare the first and last strings; their shared prefix is common to the entire list.
+2. Character-by-Character Scan:
+    - Use the first string as a reference and compare each character with the others.
+    - Stop at the first mismatch or when any string ends.
+'''
+
 class BruteForce:
     # Method to find the longest common prefix in a list of strings
     def longestCommonPrefix(self, strs):

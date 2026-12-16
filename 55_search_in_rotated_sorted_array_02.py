@@ -1,5 +1,22 @@
 
 
+'''
+Title: Search in a Rotated Sorted Array with Duplicates
+Description: Given a rotated sorted array that may contain duplicates and a target k, return whether k is present.
+
+test Cases:
+    # nums = [7, 8, 1, 2, 3, 3, 3, 4, 5, 6], k = 3 -> True
+    # nums = [7, 8, 1, 2, 3, 3, 3, 4, 5, 6], k = 9 -> False
+    # nums = [3, 3, 3, 3], k = 3 -> True
+
+Approaches:
+1. Linear Search:
+    - Check each element for k.
+2. Modified Binary Search:
+    - Identify a sorted half and decide whether k can lie within it.
+    - When the low, middle, and high values are equal, shrink both ends to handle ambiguity.
+'''
+
 class BruteForce:
     # Function to search for the target element in a rotated sorted array
     def searchInARotatedSortedArrayII(self, nums, k):

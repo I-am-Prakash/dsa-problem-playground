@@ -1,5 +1,21 @@
 
 
+'''
+Title: Search X in a Sorted Array
+Description: Given a sorted array and a target, return an index where the target occurs, or -1 if it is absent.
+
+test Cases:
+    # nums = [-1, 0, 3, 5, 9, 12], target = 9 -> 4
+    # nums = [-1, 0, 3, 5, 9, 12], target = 2 -> -1
+    # nums = [], target = 1 -> -1
+
+Approaches:
+1. Iterative Binary Search:
+    - Compare the target with the middle element and discard the half that cannot contain it.
+2. Recursive Binary Search:
+    - Apply the same middle-element comparison recursively to the remaining half.
+'''
+
 class IterativeSol:
     # Function to find the given target in a sorted array
     def search(self, nums, target):

@@ -1,5 +1,24 @@
 
 
+'''
+Title: Count Subarrays with Given Sum
+Description: Given an integer array and a target k, count all contiguous subarrays whose elements sum to k.
+
+test Cases:
+    # nums = [3, 1, 2, 4], k = 6 -> 2
+    # nums = [1, 1, 1], k = 2 -> 2
+    # nums = [1, 2, 3], k = 7 -> 0
+
+Approaches:
+1. Brute Force:
+    - Enumerate every subarray and recalculate its sum.
+2. Improved Brute Force:
+    - Fix each starting index and extend the subarray while maintaining its sum.
+3. Prefix Sum with a Frequency Map:
+    - Track the running prefix sum and its occurrence count.
+    - For each position, count earlier prefix sums equal to the current sum minus k.
+'''
+
 class BruteForce:
     def subarraySum(self, nums, k):
         n = len(nums)

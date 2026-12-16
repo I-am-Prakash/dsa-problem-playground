@@ -1,5 +1,22 @@
 
 
+'''
+Title: Upper Bound
+Description: Given a sorted array and x, return the index of the first element strictly greater than x. If no such element exists, return the array length.
+
+test Cases:
+    # nums = [1, 2, 2, 3], x = 2 -> 3
+    # nums = [1, 2, 2, 3], x = 0 -> 0
+    # nums = [1, 2, 2, 3], x = 3 -> 4
+
+Approaches:
+1. Linear Search:
+    - Return the first index whose value is greater than x.
+2. Binary Search:
+    - When a middle value is greater than x, save its index and continue searching left.
+    - Otherwise, continue searching right.
+'''
+
 class BruteForce:
     # Function to find the upper bound
     def upperBound(self, nums, x):

@@ -1,4 +1,19 @@
 
+'''
+Title: Isomorphic Strings
+Description: Determine whether two strings of equal length can be transformed into each other with a one-to-one mapping between their characters. Repeated characters must map consistently, and distinct characters cannot map to the same character.
+
+test Cases:
+    # s = "egg", t = "add" -> True
+    # s = "foo", t = "bar" -> False
+    # s = "paper", t = "title" -> True
+
+Approaches:
+1. Last-Seen Position Mapping:
+    - Record the most recent index for each character in both strings.
+    - At every position, verify that the two characters have matching last-seen positions.
+'''
+
 class Solution:
     def isomorphicString(self, s, t):
         # Arrays to store the last seen positions of characters in s and t

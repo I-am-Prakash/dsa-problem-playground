@@ -1,5 +1,22 @@
 
 
+'''
+Title: Reverse a String
+Description: Reverse the input string in place. The script represents the string as a mutable list of characters.
+
+test Cases:
+    # s = ['h', 'e', 'l', 'l', 'o'] -> ['o', 'l', 'l', 'e', 'h']
+    # s = ['H', 'a', 'n', 'n', 'a', 'h'] -> ['h', 'a', 'n', 'n', 'a', 'H']
+    # s = ['x'] -> ['x']
+
+Approaches:
+1. Temporary Array:
+    - Copy characters into a temporary list in reverse order.
+    - Copy the reversed characters back into the input list.
+2. Two Pointers:
+    - Swap characters at the two ends and move the pointers inward.
+'''
+
 class BruteForce:
     # Function to reverse a string
     def reverseString(self, s):

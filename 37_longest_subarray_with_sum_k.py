@@ -1,6 +1,27 @@
 
 
 
+'''
+Title: Longest Subarray with Sum K
+Description: Given an integer array and a target k, find the maximum length of a contiguous subarray whose elements sum to k. The array may contain positive and negative values.
+
+test Cases:
+    # nums = [-1, 1, 1], k = 1 -> 3
+    # nums = [10, 5, 2, 7, 1, 9], k = 15 -> 4
+    # nums = [1, 2, 3], k = 7 -> 0
+
+Approaches:
+1. Brute Force:
+    - Enumerate every subarray and calculate its sum.
+2. Prefix Sum with a Hash Map:
+    - Track prefix sums and their earliest indices.
+    - Look for a previous prefix sum equal to the current sum minus k.
+    - Supports arrays with positive, zero, and negative values.
+3. Sliding Window:
+    - Expand and shrink a window while tracking its sum.
+    - Works when all array values are non-negative.
+'''
+
 class BruteForce:
     def longestSubarray(self, nums, k):
         n = len(nums) 

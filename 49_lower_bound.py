@@ -1,5 +1,22 @@
 
 
+'''
+Title: Lower Bound
+Description: Given a sorted array and x, return the index of the first element greater than or equal to x. If no such element exists, return the array length.
+
+test Cases:
+    # nums = [1, 2, 2, 3], x = 2 -> 1
+    # nums = [1, 2, 2, 3], x = 0 -> 0
+    # nums = [1, 2, 2, 3], x = 4 -> 4
+
+Approaches:
+1. Linear Search:
+    - Return the first index whose value is at least x.
+2. Binary Search:
+    - When a middle value is at least x, save its index and continue searching left.
+    - Otherwise, continue searching right.
+'''
+
 class BruteForce:
     # Function to find the lower bound
     def lowerBound(self, nums, x):

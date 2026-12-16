@@ -1,5 +1,24 @@
 
 
+'''
+Title: Count Subarrays with XOR K
+Description: Given an integer array and a target k, count all contiguous subarrays whose bitwise XOR is k.
+
+test Cases:
+    # nums = [4, 2, 2, 6, 4], k = 6 -> 4
+    # nums = [1, 2, 3], k = 0 -> 1
+    # nums = [1, 2, 3], k = 7 -> 0
+
+Approaches:
+1. Brute Force:
+    - Enumerate every subarray and recalculate its XOR.
+2. Improved Brute Force:
+    - Fix each starting index and extend the subarray while maintaining its XOR.
+3. Prefix XOR with a Frequency Map:
+    - Track the running prefix XOR and its occurrence count.
+    - For each position, count earlier prefix XORs equal to the current XOR XOR k.
+'''
+
 class BruteForce:
     # Function to count the number of subarrays with XOR k
     def subarraysWithXorK(self, nums, k):

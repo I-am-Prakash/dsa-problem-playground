@@ -1,5 +1,22 @@
 
 
+'''
+Title: Valid Anagram
+Description: Determine whether two strings contain exactly the same characters with the same frequencies, regardless of order. The counting-array approach in this file expects lowercase English letters.
+
+test Cases:
+    # s = "integer", t = "tegerni" -> True
+    # s = "rat", t = "car" -> False
+    # s = "a", t = "aa" -> False
+
+Approaches:
+1. Sort and Compare:
+    - Check that the lengths match, then compare the sorted characters.
+2. Character Frequency Counting:
+    - Count each lowercase letter in the first string and decrement counts using the second.
+    - The strings are anagrams when all counts return to zero.
+'''
+
 class BruteForce:
     def anagramStrings(self, s, t):
         # If lengths are not equal, they cannot be anagrams

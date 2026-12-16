@@ -1,5 +1,22 @@
 
 
+'''
+Title: Find Minimum in a Rotated Sorted Array
+Description: Given a non-empty rotated sorted array of distinct values, return its minimum element.
+
+test Cases:
+    # arr = [4, 5, 6, 7, 0, 1, 2, 3] -> 0
+    # arr = [3, 4, 5, 1, 2] -> 1
+    # arr = [1, 2, 3, 4] -> 1
+
+Approaches:
+1. Linear Scan:
+    - Traverse the array and keep the smallest value seen.
+2. Binary Search:
+    - Use the sorted halves to discard the region that cannot contain the minimum.
+    - Track the smallest candidate found while narrowing the search.
+'''
+
 class Solution:
     # Function to find minimum element in a list
     def findMin(self, arr):

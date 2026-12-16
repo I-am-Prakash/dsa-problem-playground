@@ -1,5 +1,22 @@
 
 
+'''
+Title: Search in a Rotated Sorted Array
+Description: Given a rotated sorted array with distinct values and a target, return the target's index or -1 if it is absent.
+
+test Cases:
+    # nums = [7, 8, 9, 1, 2, 3, 4, 5, 6], target = 1 -> 3
+    # nums = [7, 8, 9, 1, 2, 3, 4, 5, 6], target = 4 -> 6
+    # nums = [7, 8, 9, 1, 2, 3, 4, 5, 6], target = 10 -> -1
+
+Approaches:
+1. Linear Search:
+    - Check each element until the target is found or the array ends.
+2. Modified Binary Search:
+    - Identify which half is sorted.
+    - Keep the half that could contain the target and discard the other half.
+'''
+
 class LinearSearch:
     # Function to search for the target element in the array
     def search(self, nums, target):

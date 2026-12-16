@@ -1,5 +1,20 @@
 
 
+'''
+Title: Palindrome Check
+Description: Check whether a string reads the same forward and backward, comparing characters exactly as provided.
+
+test Cases:
+    # s = "racecar" -> True
+    # s = "hello" -> False
+    # s = "" -> True
+
+Approaches:
+1. Two Pointers:
+    - Compare characters from the start and end of the string.
+    - Return false on the first mismatch; otherwise move inward until the pointers meet.
+'''
+
 class Solution:
     # Function to check if a given string is a palindrome
     def palindromeCheck(self, s):

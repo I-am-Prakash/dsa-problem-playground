@@ -1,5 +1,21 @@
 
 
+'''
+Title: Sort Characters by Frequency
+Description: Return the distinct lowercase English letters in s ordered by descending frequency; characters with equal frequencies appear in alphabetical order.
+
+test Cases:
+    # s = "tree" -> ['e', 'r', 't']
+    # s = "cccaaa" -> ['a', 'c']
+    # s = "" -> []
+
+Approaches:
+1. Frequency Counting and Sorting:
+    - Count occurrences of each lowercase letter.
+    - Sort by frequency descending, then alphabetically ascending.
+    - Return each present character once in that order.
+'''
+
 class Solution:
     def frequencySort(self, s):
         # Frequency array for characters 'a' to 'z'

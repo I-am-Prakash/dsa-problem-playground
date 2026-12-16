@@ -1,5 +1,21 @@
 
 
+'''
+Title: Floor and Ceil in a Sorted Array
+Description: Given a sorted array and x, return the floor (greatest value less than or equal to x) and ceil (smallest value greater than or equal to x). Return -1 for either value when it does not exist.
+
+test Cases:
+    # nums = [3, 4, 4, 7, 8, 10], x = 5 -> [4, 7]
+    # nums = [3, 4, 4, 7, 8, 10], x = 4 -> [4, 4]
+    # nums = [3, 4, 4, 7, 8, 10], x = 11 -> [10, -1]
+
+Approaches:
+1. Binary Search for the Floor:
+    - Track the greatest value at most x and search for a larger qualifying value.
+2. Binary Search for the Ceil:
+    - Track the smallest value at least x and search for a smaller qualifying value.
+'''
+
 class Solution:
     def findFloor(self, nums, n, x):
         low, high = 0, n - 1

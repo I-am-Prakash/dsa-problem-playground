@@ -1,5 +1,21 @@
 
 
+'''
+Title: Rotated String
+Description: Check whether goal can be formed by rotating s some number of positions while preserving character order.
+
+test Cases:
+    # s = "abcde", goal = "cdeab" -> True
+    # s = "abcde", goal = "abced" -> False
+    # s = "", goal = "" -> True
+
+Approaches:
+1. Try Every Rotation:
+    - Generate each possible rotation of s and compare it with goal.
+2. Concatenation Check:
+    - If lengths match, check whether goal occurs in s concatenated with itself.
+'''
+
 class BruteForce:
     def rotateString(self, s, goal):
    # Strings must be same length to be rotations of each other

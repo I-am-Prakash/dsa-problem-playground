@@ -1,5 +1,21 @@
 
 
+'''
+Title: Search Insert Position
+Description: Given a sorted array of distinct integers and a target, return its index if present; otherwise, return the index where it should be inserted to preserve sorted order.
+
+test Cases:
+    # nums = [1, 3, 5, 6], target = 5 -> 2
+    # nums = [1, 3, 5, 6], target = 2 -> 1
+    # nums = [1, 3, 5, 6], target = 7 -> 4
+
+Approaches:
+1. Linear Search:
+    - Return the first index whose value is at least the target, or the array length.
+2. Binary Search:
+    - Find the first index whose value is at least the target.
+'''
+
 class BruteForce:
     def searchInsert(self, nums, target):
         # Iterate through the list

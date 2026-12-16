@@ -1,5 +1,20 @@
 
 
+'''
+Title: Largest Odd Number in a String
+Description: Find the largest-valued odd-number substring that can be obtained by removing zero or more digits from the beginning of the given non-negative integer string.
+
+test Cases:
+    # s = "50472" -> "5047"
+    # s = "4206" -> ""
+    # s = "35427" -> "35427"
+
+Approaches:
+1. Scan from the Right:
+    - Find the rightmost odd digit; the prefix ending there is the largest possible odd substring.
+    - Remove leading zeroes from that prefix before returning it.
+'''
+
 class Solution:
     # Function to find the largest odd number 
     # that is a substring of given string 
