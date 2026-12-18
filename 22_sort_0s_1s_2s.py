@@ -1,25 +1,21 @@
 '''
-This code provides three different approaches to sort an array containing only 0s, 1s, and 2s.
+Title: Sort 0s, 1s, and 2s
+Description: Given an array containing only 0, 1, and 2, sort it in nondecreasing order.
 
 test Cases:
     # nums = [2, 0, 1, 1, 0, 2] -> [0, 0, 1, 1, 2, 2]
     # nums = [0, 2, 1, 2, 0, 1] -> [0, 0, 1, 1, 2, 2]
     # nums = [0, 1, 2, 0, 1, 2] -> [0, 0, 1, 1, 2, 2]
     # nums = [2, 0,1] -> [0, 1, 2]
+    # Edge case: nums = [0, 0, 0] -> [0, 0, 0]
 
 Approaches:
-    1. Brute Force Approach:
-        - Sort the array using the built-in sort function.
-        - This approach has a time complexity of O(N log N).
-
-    2. Better Approach:
-        - Count the number of 0s, 1s, and 2s in the array.
-        - Overwrite the original array based on the counts.
-        - This approach has a time complexity of O(N) and space complexity of O(1).
-
-    3. Optimized Approach (Dutch National Flag Algorithm):
-        - Use three pointers (low, mid, high) to sort the array in a single pass.
-        - This approach has a time complexity of O(N) and space complexity of O(1).
+1. Brute Force:
+    - Sort the array with the built-in sort function.
+2. Counting:
+    - Count 0s, 1s, and 2s, then overwrite the array in sorted order.
+3. Dutch National Flag:
+    - Use low, mid, and high pointers to sort the array in one pass.
 '''
 
 

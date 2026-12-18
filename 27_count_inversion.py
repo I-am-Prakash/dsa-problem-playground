@@ -7,6 +7,7 @@ test Cases:
     # nums = [5, 4, 3, 2, 1] -> 10
     # nums = [1, 20, 6, 4, 5] -> 5
     # nums = [9,5,4,2] -> 6
+    # Edge case: nums = [1, 2, 3, 4, 5] -> 0
 
 Approaches:
 1. Brute Force Approach:

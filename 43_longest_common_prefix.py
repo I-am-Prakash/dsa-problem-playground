@@ -7,7 +7,7 @@ Description: Given a list of strings, return the longest prefix shared by every 
 test Cases:
     # strs = ["flower", "flow", "flight"] -> "fl"
     # strs = ["dog", "racecar", "car"] -> ""
-    # strs = ["alone"] -> "alone"
+    # Edge case: strs = ["alone"] -> "alone"
 
 Approaches:
 1. Sort and Compare:

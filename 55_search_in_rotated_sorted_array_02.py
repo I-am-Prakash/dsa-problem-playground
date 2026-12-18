@@ -7,7 +7,7 @@ Description: Given a rotated sorted array that may contain duplicates and a targ
 test Cases:
     # nums = [7, 8, 1, 2, 3, 3, 3, 4, 5, 6], k = 3 -> True
     # nums = [7, 8, 1, 2, 3, 3, 3, 4, 5, 6], k = 9 -> False
-    # nums = [3, 3, 3, 3], k = 3 -> True
+    # Edge case: nums = [3, 3, 3, 3], k = 3 -> True
 
 Approaches:
 1. Linear Search:

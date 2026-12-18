@@ -1,14 +1,14 @@
 '''
-This code defines a class `PascalTriangle_03` that generates Pascal's Triangle up to a specified number of rows. It includes two main methods:
-1. `generateRow(row)`: This method generates a single row of Pascal's Triangle based on the row number provided. It uses the combinatorial formula to compute each element in the row.
-2. `pascalTriangleIII(n)`: This method generates the entire Pascal's Triangle up to `n` rows by calling the `generateRow` method for each row and storing the results in a list.
+Title: Pascal Triangle - Generate
+Description: Given n, generate Pascal's Triangle with n rows.
 
 test Cases:
     # n = 5 -> [[1], [1, 1], [1, 2, 1], [1, 3, 3, 1], [1, 4, 6, 4, 1]]
     # n = 4 -> [[1], [1, 1], [1, 2, 1], [1, 3, 3, 1]]
-Approach:
-    1. Use the combinatorial formula to compute each element in a row of Pascal's Triangle.
-    2. Generate each row up to `n` and store them in a list to form the complete triangle.
+    # Edge case: n = 1 -> [[1]]
+Approaches:
+1. Generate Each Row:
+    - Generate every row from 1 to n using the combinatorial recurrence.
 '''
 
 class PascalTriangle_03:

@@ -6,7 +6,7 @@ Description: Find the largest-valued odd-number substring that can be obtained b
 
 test Cases:
     # s = "50472" -> "5047"
-    # s = "4206" -> ""
+    # Edge case: s = "4206" -> ""
     # s = "35427" -> "35427"
 
 Approaches:

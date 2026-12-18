@@ -2,11 +2,11 @@
 Title: Next Permutation
 Description: Implementation of two approaches to find the next lexicographical permutation of a given array.
 
-test cases:
+test Cases:
     # nums = [1, 2, 3] -> [1, 3, 2]
     # nums = [3, 2, 1] -> [1, 2, 3]
     # nums = [1, 1, 5] -> [1, 5, 1]
-    # nums = [1] -> [1]
+    # Edge case: nums = [1] -> [1]
 
 Approaches:
 1. Brute Force Approach:

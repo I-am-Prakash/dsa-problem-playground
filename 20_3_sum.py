@@ -1,23 +1,20 @@
 '''
-This code implements three different approaches to solve the "3Sum" problem, which involves finding all unique triplets in an array that sum up to zero. 
+Title: 3 Sum
+Description: Given an array, return all unique triplets whose sum is zero.
 
 test Cases:
     # nums = [-1, 0, 1, 2, -1, -4] -> [[-1, -1, 2], [-1, 0, 1]]
     # nums = [0, 0, 0] -> [[0, 0, 0]]
     # nums = [-2, 0, 1, 1, 2] -> [[-2, 0, 2], [-2, 1, 1]]
+    # Edge case: nums = [0, 0, 0] -> [[0, 0, 0]]
     
 Approaches:
-    1. Brute Force Approach: 
-        - Use three nested loops to check all possible triplets in the array.
-        - If a triplet sums up to zero, add it to a set to ensure uniqueness.
-        - Convert the set to a list of lists and return it.
-    2. Better Approach:
-        - Use two nested loops and a hash set to find pairs that sum up to the negative of the current element.
-        - For each element, check if the complement (negative of the sum of the current element and the second element) exists in the hash set.
-        - If it exists, add the triplet to a set to ensure uniqueness.  
-    3. Optimized Approach:
-        - Sort the input array.
-        - Use a single loop and two pointers to find pairs that sum up to the negative of the current element.
+1. Brute Force:
+    - Check every triplet and store unique zero-sum results in a set.
+2. Hash Set:
+    - For each pair, search for the complement that makes the triplet sum to zero.
+3. Sorted Two Pointers:
+    - Sort the array and use two pointers for each fixed element.
 '''
 
 

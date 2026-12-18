@@ -4,7 +4,7 @@ Description: Find the maximum product obtainable from a contiguous subarray in t
 
 test Cases:
     # nums = [4, 5, 3, 7, 1, 2] -> 420
-    # nums = [-2, 0, -1] -> 1
+    # Edge case: nums = [-2, 0, -1] -> 1
     # nums = [-2, 3, -4] -> 24
 
 Approaches:

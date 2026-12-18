@@ -7,6 +7,7 @@ test Cases:
     # s = "egg", t = "add" -> True
     # s = "foo", t = "bar" -> False
     # s = "paper", t = "title" -> True
+    # Edge case: s = "a", t = "a" -> True
 
 Approaches:
 1. Last-Seen Position Mapping:

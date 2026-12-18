@@ -8,6 +8,7 @@ test Cases:
     # nums = [3, 1, 2, 4], k = 6 -> 2
     # nums = [1, 1, 1], k = 2 -> 2
     # nums = [1, 2, 3], k = 7 -> 0
+    # Edge case: nums = [], k = 0 -> 0
 
 Approaches:
 1. Brute Force:

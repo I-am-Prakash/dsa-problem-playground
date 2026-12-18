@@ -1,14 +1,17 @@
 '''
-This code provides two different approaches to find the intersection of two sorted arrays.
+Title: Intersection of Two Sorted Arrays
+Description: Given two sorted arrays, return their intersection while preserving duplicate occurrences as required by the inputs.
 
 test Cases:
     # nums1 = [1, 2, 3, 3, 4, 5, 6, 7], nums2 = [3, 3, 4, 4, 5, 8] -> [3, 3, 4, 5]
-    # nums1 = [1, 2, 3], nums2 = [4, 5, 6] -> []
+    # Edge case: nums1 = [1, 2, 3], nums2 = [4, 5, 6] -> []
     # nums1 = [1, 2, 3, 4, 5], nums2 = [2, 3, 4] -> [2, 3, 4]
 
 Approaches:
-    1. Brute Force: Use a nested loop to compare each element of the first array with each element of the second array. If a match is found, add it to the result list and mark it as visited to avoid duplicates.
-    2. Optimized: Use two pointers to traverse both arrays simultaneously. If the elements at both pointers are equal, add the element to the result list and move both pointers forward. If the element in the first array is smaller, move the pointer in the first array forward; otherwise, move the pointer in the second array forward.
+1. Brute Force:
+    - Compare elements with nested loops and mark matched second-array positions as visited.
+2. Optimized:
+    - Use two pointers and advance the pointer with the smaller value.
 '''
 class BruteForce:
     #Function to find intersection of two sorted arrays

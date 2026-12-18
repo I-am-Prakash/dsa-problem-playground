@@ -7,7 +7,7 @@ Description: Reverse the input string in place. The script represents the string
 test Cases:
     # s = ['h', 'e', 'l', 'l', 'o'] -> ['o', 'l', 'l', 'e', 'h']
     # s = ['H', 'a', 'n', 'n', 'a', 'h'] -> ['h', 'a', 'n', 'n', 'a', 'H']
-    # s = ['x'] -> ['x']
+    # Edge case: s = ['x'] -> ['x']
 
 Approaches:
 1. Temporary Array:

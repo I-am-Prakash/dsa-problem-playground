@@ -7,6 +7,7 @@ test Cases:
     # Result in nums1 = [-5, -3, -2, 1, 4, 5, 8]
     # nums1 = [1, 2, 3, 0, 0, 0], m = 3, nums2 = [2, 5, 6], n = 3
     # Result in nums1 = [1, 2, 2, 3, 5, 6]
+    # Edge case: nums1 = [0], m = 0, nums2 = [1], n = 1 -> [1]
 
 Approaches:
 1. Brute Force Approach:

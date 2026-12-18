@@ -5,7 +5,7 @@ Description: Sort an array by recursively dividing it into halves and merging th
 test Cases:
     # nums = [9, 4, 7, 6, 3, 1, 5] -> [1, 3, 4, 5, 6, 7, 9]
     # nums = [5, 2, 8, 1, 3] -> [1, 2, 3, 5, 8]
-    # nums = [2, 1] -> [1, 2]
+    # Edge case: nums = [1] -> [1]
 
 Approaches:
 1. Merge Sort:

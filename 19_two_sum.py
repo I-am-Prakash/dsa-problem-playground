@@ -1,28 +1,20 @@
 '''
-This code implements three different approaches to solve the "Two Sum" problem, 
-which involves finding two indices in an array 
-such that their corresponding elements sum up to a given target value.
+Title: Two Sum
+Description: Given an array and a target, return the indices of two values whose sum equals the target.
 
 test Cases:
     # nums = [2, 6, 5, 8, 11], target = 14 -> [1, 3]
     # nums = [1, 2, 3, 4, 5], target = 9 -> [3, 4]
     # nums = [3, 2, 4], target = 6 -> [1, 2]
+    # Edge case: nums = [3, 3], target = 6 -> [0, 1]
 
-Approach:
-    1. Brute Force Approach:
-        - Use two nested loops to check all pairs of elements in the array.
-        - If a pair sums up to the target, return their indices.
-
-    2. Better Approach:
-        - Use a hash map (dictionary) to store elements and their indices.
-        - For each element, check if the complement (target - current element) exists in the hash map.
-        - If it exists, return the indices of the current element and its complement.
-
-    3. Optimized Approach:
-        - Create a list of tuples containing elements and their original indices.
-        - Sort this list based on the elements.
-        - Use two pointers to find two numbers that sum up to the target.
-        - Return their original indices.
+Approaches:
+1. Brute Force:
+    - Check every pair with nested loops.
+2. Hash Map:
+    - Store visited values and look for the complement of each current value.
+3. Sorted Two Pointers:
+    - Sort value-index pairs and use two pointers to find the target sum.
 '''
 
 

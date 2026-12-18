@@ -1,12 +1,17 @@
-''' This program finds the maximum number of consecutive 1s in a binary array.
-Test Cases
+'''
+Title: Maximum Consecutive Ones
+Description: Given a binary array, return the maximum number of consecutive 1s.
+
+test Cases:
     # [1,1,0,1,1,1] -> 3
     # [1,0,1,1,0,1] -> 2
     # [0,0,0,0] -> 0
-    # [] -> 0
-    # [1,1,1,1] -> 4 
+    # Edge case: [] -> 0
+    # Edge case: [1,1,1,1] -> 4 
 
-    Approach: Single Traversal
+Approaches:
+1. Single Traversal:
+    - Count the current consecutive 1s and update the maximum whenever the count increases.
 '''
 class Solution:
     def findMaxConsecutiveOnes(self, nums):

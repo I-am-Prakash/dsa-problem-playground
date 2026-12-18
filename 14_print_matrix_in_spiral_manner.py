@@ -1,17 +1,16 @@
 '''
-This code defines a class `SpiralMatrix` that contains a method `spiralOrder` 
-to print the elements of a given 2D matrix in spiral order. 
-
-The method uses four pointers (`top`, `bottom`, `left`, and `right`) to keep track of the boundaries of the matrix as it traverses it in a spiral manner. The elements are collected in a list `ans`, which is returned at the end.
+Title: Print Matrix in Spiral Manner
+Description: Given a 2D matrix, return its elements in clockwise spiral order.
 
 test Cases:
     # [[1, 2, 3, 4], [5, 6, 7, 8], [9, 10, 11, 12], [13, 14, 15, 16]] -> [1, 2, 3, 4, 8, 12, 16, 15, 14, 13, 9, 5, 6, 7, 11, 10]
     # [[1, 2, 3], [4, 5, 6], [7, 8, 9]] -> [1, 2, 3, 6, 9, 8, 7, 4, 5]
     # [[1, 2], [3, 4]] -> [1, 2, 4, 3]
-Approach:
-    1. Use four pointers to track the boundaries of the matrix.
-    2. Traverse the matrix in a spiral order by moving along the boundaries.
-    3. Collect the elements in a list and return it.
+    # Edge case: [[1]] -> [1]
+Approaches:
+1. Boundary Pointers:
+    - Track top, bottom, left, and right boundaries.
+    - Traverse each boundary in order and shrink it until every element is visited.
 '''
 class SpiralMatrix:
     # Function to print matrix in spiral manner

@@ -1,14 +1,17 @@
 '''
-This code provides two implementations to remove duplicates from a sorted array. 
-The first implementation uses a brute-force approach with a set to store unique elements, 
-while the second implementation uses an optimized two-pointer technique to achieve the same result in-place.
+Title: Remove Duplicates from a Sorted Array
+Description: Given a sorted array, remove duplicates in-place and return the count of unique elements.
 
 test Cases:
     # [1,1,2,2,2,3,3] -> [1,2,3]
     # [0,0,1,1,1,2,2,3,3,4] -> [0,1,2,3,4]
+    # Edge case: [1, 1, 1] -> [1]
+
 Approaches:
-    1. Brute Force: Use a set to store unique elements and then copy them back to the array.
-    2. Optimized: Use two pointers to remove duplicates in-place.
+1. Brute Force:
+    - Use a set to store unique elements and copy them back to the array.
+2. Optimized:
+    - Use two pointers to remove duplicates in-place.
 '''
 
 

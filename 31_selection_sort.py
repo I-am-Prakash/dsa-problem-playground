@@ -6,7 +6,7 @@ from the unsorted portion and placing it at the start of that portion.
 test Cases:
     # nums = [64, 25, 12, 22, 11] -> [11, 12, 22, 25, 64]
     # nums = [5, 1, 4, 2, 8] -> [1, 2, 4, 5, 8]
-    # nums = [1, 2, 3, 4] -> [1, 2, 3, 4]
+    # Edge case: nums = [1] -> [1]
 
 Approaches:
 1. Selection Sort:

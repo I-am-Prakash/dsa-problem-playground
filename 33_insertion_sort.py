@@ -7,7 +7,7 @@ position among the previously sorted elements.
 test Cases:
     # nums = [13, 46, 24, 52, 20, 9] -> [9, 13, 20, 24, 46, 52]
     # nums = [5, 1, 4, 2] -> [1, 2, 4, 5]
-    # nums = [1, 2, 3] -> [1, 2, 3]
+    # Edge case: nums = [1] -> [1]
 
 Approaches:
 1. Insertion Sort:

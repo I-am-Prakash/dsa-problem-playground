@@ -7,7 +7,7 @@ Description: Check whether a string reads the same forward and backward, compari
 test Cases:
     # s = "racecar" -> True
     # s = "hello" -> False
-    # s = "" -> True
+    # Edge case: s = "" -> True
 
 Approaches:
 1. Two Pointers:

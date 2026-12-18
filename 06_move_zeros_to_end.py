@@ -1,18 +1,18 @@
 '''
-This code provides two implementations to move all zeroes in an array to the end while maintaining the relative order of non-zero elements.
+Title: Move Zeroes to End
+Description: Given an array, move all zeroes to the end while preserving the relative order of non-zero elements.
 
 test Cases:
     # [1,0,2,3,2,0,0,4,5,1] -> [1,2,3,2,4,5,1,0,0,0]
     # [0,0,0,1,2,3] -> [1,2,3,0,0,0]
     # [1,2,3,0,0] -> [1,2,3,0,0]
-    # [0,0,0,0] -> [0,0,0,0]
+    # Edge case: [0,0,0,0] -> [0,0,0,0]
 
 Approaches:
-
-1. The BruteForce class uses a temporary array to store non-zero elements and then fills the original array with these elements followed by zeroes. 
-
-2. The Optimized class uses a two-pointer technique to swap non-zero elements to the front of the array, effectively moving all zeroes to the end in a single pass.
-
+1. Brute Force:
+    - Store non-zero elements in a temporary array, then copy them back followed by zeroes.
+2. Optimized:
+    - Use a two-pointer technique to move non-zero elements to the front in a single pass.
 '''
 
 class BruteForce:

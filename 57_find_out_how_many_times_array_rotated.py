@@ -8,6 +8,8 @@ test Cases:
     # nums = [4, 5, 6, 7, 0, 1, 2, 3] -> 4
     # nums = [1, 2, 3, 4, 5, 6, 7, 0] -> 7
     # nums = [1, 2, 3, 4] -> 0
+    # Edge case: nums = [1] -> 0
+    # Edge case: nums = [2, 1] -> 1
 
 Approaches:
 1. Linear Scan:

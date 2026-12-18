@@ -8,6 +8,7 @@ test Cases:
     # nums = [3, 4, 4, 7, 8, 10], x = 5 -> [4, 7]
     # nums = [3, 4, 4, 7, 8, 10], x = 4 -> [4, 4]
     # nums = [3, 4, 4, 7, 8, 10], x = 11 -> [10, -1]
+    # Edge case: nums = [], x = 5 -> [-1, -1]
 
 Approaches:
 1. Binary Search for the Floor:

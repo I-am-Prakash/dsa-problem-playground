@@ -7,7 +7,7 @@ Description: Return the distinct lowercase English letters in s ordered by desce
 test Cases:
     # s = "tree" -> ['e', 'r', 't']
     # s = "cccaaa" -> ['a', 'c']
-    # s = "" -> []
+    # Edge case: s = "" -> []
 
 Approaches:
 1. Frequency Counting and Sorting:

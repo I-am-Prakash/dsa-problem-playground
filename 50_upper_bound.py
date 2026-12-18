@@ -8,6 +8,7 @@ test Cases:
     # nums = [1, 2, 2, 3], x = 2 -> 3
     # nums = [1, 2, 2, 3], x = 0 -> 0
     # nums = [1, 2, 2, 3], x = 3 -> 4
+    # Edge case: nums = [], x = 2 -> 0
 
 Approaches:
 1. Linear Search:

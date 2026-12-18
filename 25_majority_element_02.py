@@ -5,7 +5,7 @@ Description: Implementation of three approaches
 
 test Cases:
     # arr = [11, 33, 33, 11, 33, 11] -> [11, 33]
-    # arr = [1, 2, 3, 4] -> []
+    # Edge case: arr = [1, 2, 3, 4] -> []
     # arr = [1, 1, 1, 3, 3, 2, 2, 2] -> [1, 2]
 Approaches:
 1. Brute Force Approach:

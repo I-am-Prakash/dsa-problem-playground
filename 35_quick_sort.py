@@ -6,7 +6,7 @@ recursively sorting the elements on both sides of the pivot.
 test Cases:
     # nums = [4, 6, 2, 5, 7, 9, 1, 3] -> [1, 2, 3, 4, 5, 6, 7, 9]
     # nums = [3, 1, 2] -> [1, 2, 3]
-    # nums = [1, 2, 3, 4] -> [1, 2, 3, 4]
+    # Edge case: nums = [1] -> [1]
 
 Approaches:
 1. Quick Sort:

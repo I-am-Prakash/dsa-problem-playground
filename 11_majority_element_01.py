@@ -1,17 +1,19 @@
 '''
-This code implements three different approaches to find the majority element in an array. The majority element is defined as the element that appears more than n/2 times in the array, where n is the size of the array.
+Title: Majority Element
+Description: Given an array, return the element appearing more than n/2 times, or -1 when no such element exists.
 
 test Cases:
     # [2, 2, 1, 1, 1, 2, 2] -> 2
     # [3, 3, 4, 2, 4, 4, 2, 4, 4] -> 4
-    # [1, 2, 3, 4] -> -1 (no majority element)
+    # Edge case: [1, 2, 3, 4] -> -1 (no majority element)
     # [1, 1, 1, 2, 2] -> 1
 Approaches:
-    1. Brute Force: Use nested loops to count the occurrences of each element and check if it is greater than n/2.
-
-    2. Better Approach: Use a hash map to count the occurrences of each element and check if any element's count exceeds n/2.
-
-    3. Optimized: Use the Boyer-Moore Voting Algorithm to find a candidate for the majority element and then verify if it is indeed the majority element.
+1. Brute Force:
+    - Count each element with nested loops and check whether its frequency exceeds n/2.
+2. Hash Map:
+    - Count frequencies and return the element whose count exceeds n/2.
+3. Boyer-Moore Voting:
+    - Find a candidate and verify its frequency in a second pass.
 '''
 class BruteForce:
     # Function to find the majority element in an array

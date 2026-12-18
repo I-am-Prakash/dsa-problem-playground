@@ -1,15 +1,19 @@
 
 '''
-This code finds the leaders in an array, where a leader is an element that is greater than all elements to its right.
+Title: Leaders in an Array
+Description: Given an array, return all elements that are greater than every element to their right.
 
 test Cases:
     # [1, 2, 5, 3, 1, 2] -> [5, 3, 2]
     # [1, 2, 3, 4, 5] -> [5]
     # [5, 4, 3, 2, 1] -> [5, 4, 3, 2, 1]
+    # Edge case: [1] -> [1]
 
 Approaches:
-    1. The Brute Force approach checks each element against all elements to its right.
-    2. The Optimized approach starts from the right and keeps track of the maximum element seen so far.
+1. Brute Force:
+    - Check every element against all elements to its right.
+2. Optimized:
+    - Scan from right to left and retain elements that exceed the maximum seen so far.
 '''
 
 class LeadersInArray:

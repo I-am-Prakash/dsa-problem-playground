@@ -1,26 +1,21 @@
 '''
-This code implements three different approaches to solve the problem of finding 
-all unique quadruplets in an array 
-that sum up to a given target value. 
+Title: 4 Sum
+Description: Given an array and a target, return all unique quadruplets whose sum equals the target.
 
 test Cases:
     # nums = [4, 3, 3, 4, 4, 2, 1, 2, 1, 1], target = 9 -> [[1, 2, 3, 3], [1, 2, 4, 2], [1, 3, 4, 1], [2, 3, 4, 0]]
     # nums = [1, 0, -1, 0, -2, 2], target = 0 -> [[-2, -1, 1, 2], [-2, 0, 0, 2], [-1, 0, 0, 1]]
     # nums = [2, 2, 2, 2, 2], target = 8 -> [[2, 2, 2, 2]]
     # nums = [1, 2, 3, 4, 5], target = 10 -> [[1, 2, 3, 4]]
+    # Edge case: nums = [2, 2, 2, 2], target = 8 -> [[2, 2, 2, 2]]
 
 Approaches:
-    1. Brute Force Approach: 
-        - Use four nested loops to check all possible quadruplets in the array.
-        - If a quadruplet sums up to the target, add it to a set to ensure uniqueness.
-        - Convert the set to a list of lists and return it.
-    2. Better Approach:
-        - Use three nested loops and a hash set to find pairs that sum up to the negative of the current element.
-        - For each triplet, check if the complement (negative of the sum of the triplet) exists in the hash set.
-        - If it exists, add the quadruplet to a set to ensure uniqueness.  
-    3. Optimized Approach:
-        - Sort the input array.
-        - Use two nested loops and two pointers to find pairs that sum up to the negative of the sum of the current pair.
+1. Brute Force:
+    - Check every quadruplet and store unique target-sum results in a set.
+2. Hash Set:
+    - For each triplet, search for the complement that completes the target sum.
+3. Sorted Two Pointers:
+    - Sort the array, fix two values, and use two pointers for the remaining pair.
 '''
 
 

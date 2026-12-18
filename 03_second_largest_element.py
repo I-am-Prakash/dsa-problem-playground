@@ -1,18 +1,22 @@
 '''
-This code provides three different approaches to find the second largest element in an array of integers.
+Title: Second Largest Element
+Description: Given an array of integers, return the second largest distinct element, or -1 when it does not exist.
 
-Test Cases
+test Cases:
     # [1,3,5,2] -> 3
     # [1,7,5,4,6] -> 6
-    # [1,1,1,1] -> -1
-    # [] -> -1
-    # [1] -> -1
+    # Edge case: [1,1,1,1] -> -1
+    # Edge case: [] -> -1
+    # Edge case: [1] -> -1
     # [1,2,3,4,5] -> 4
 
 Approaches:
-    1. Brute Force: Sort the array and find the second largest element.
-    2. Better Approach: Use two traversals to find the largest and second largest elements.
-    3. Optimized: Use a single traversal to find the second largest element.
+1. Brute Force:
+    - Sort the array and find the second largest distinct element.
+2. Better Approach:
+    - Use two traversals to find the largest and second largest elements.
+3. Optimized:
+    - Use a single traversal to track the largest and second largest elements.
 '''
 
 class BruteForce:

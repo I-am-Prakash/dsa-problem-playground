@@ -1,15 +1,18 @@
 '''
-This code provides two approaches to rotate an array to the left by k positions: a brute force approach and an optimized approach.
+Title: Left Rotate Array by K Places
+Description: Given an array and k, rotate the array to the left by k positions.
 
 test Cases:
     # [1, 2, 3, 4, 5, 6], k = 2 -> [3, 4, 5, 6, 1, 2]
     # [1, 2, 3, 4, 5], k = 3 -> [4, 5, 1, 2, 3]
     # [1, 2, 3, 4, 5], k = 5 -> [1, 2, 3, 4, 5]
-    # [1, 2, 3, 4, 5], k = 0 -> [1, 2, 3, 4, 5]
+    # Edge case: [1, 2, 3, 4, 5], k = 0 -> [1, 2, 3, 4, 5]
 
 Approaches:
-1. Brute Force: Create a temporary array to store the first k elements, shift the remaining elements to the left, and then copy the k elements from the temporary array to the end of the original array.
-2. Optimized: Use array reversal technique to rotate the array in-place.
+1. Brute Force:
+    - Store the first k elements in a temporary array, shift the remaining elements left, and copy the stored elements to the end.
+2. Optimized:
+    - Reverse the array sections to rotate it in-place.
 '''
 
 # Helper function to print the array

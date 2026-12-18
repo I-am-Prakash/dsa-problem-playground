@@ -1,20 +1,17 @@
 '''
-This code provides two approaches to 
-rotate a given square matrix by 90 degrees clockwise: a brute force approach and an optimized approach.
+Title: Rotate Matrix by 90 Degrees
+Description: Given a square matrix, rotate it 90 degrees clockwise in-place.
 
 test Cases:
     # [[1, 2, 3], [4, 5, 6], [7, 8, 9]] -> [[7, 4, 1], [8, 5, 2], [9, 6, 3]]
     # [[1, 2], [3, 4]] -> [[3, 1], [4, 2]]
     # [[1]] -> [[1]]
-Approach:
-    1. Brute Force Approach:
-        - Create a new matrix to store the rotated values.
-        - Iterate through the original matrix and place each element in its new position in the rotated matrix.
-        - Copy the rotated values back to the original matrix.
-
-    2. Optimized Approach:
-        - First, transpose the matrix by swapping elements across the diagonal.
-        - Then, reverse each row of the transposed matrix to achieve the final rotated matrix.
+    # Edge case: [[1, 2], [3, 4]] -> [[3, 1], [4, 2]]
+Approaches:
+1. Brute Force:
+    - Store rotated values in a new matrix and copy them back.
+2. Optimized:
+    - Transpose the matrix and then reverse each row.
 '''
 
 

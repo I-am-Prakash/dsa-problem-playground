@@ -7,7 +7,7 @@ Description: Determine whether two strings contain exactly the same characters w
 test Cases:
     # s = "integer", t = "tegerni" -> True
     # s = "rat", t = "car" -> False
-    # s = "a", t = "aa" -> False
+    # Edge case: s = "", t = "" -> True
 
 Approaches:
 1. Sort and Compare:

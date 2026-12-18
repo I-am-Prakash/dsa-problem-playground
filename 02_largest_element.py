@@ -1,13 +1,18 @@
 '''
-Problem Statement: Given an array of integers, find the largest element in the array.
-Test Cases:
+Title: Largest Element
+Description: Given an array of integers, return the largest element.
+
+test Cases:
     # [3, 2, 1, 5, 2] -> 5
     # [10, 20, 30, 40, 50] -> 50
     # [-1, -2, -3, -4, -5] -> -1
+    # Edge case: [7] -> 7
 
-    Approaches:
-    1. Brute Force: Sort the array and return the last element.
-    2. Optimized: Traverse the array and keep track of the maximum element found so far.
+Approaches:
+1. Brute Force:
+    - Sort the array and return its last element.
+2. Optimized:
+    - Traverse the array and keep track of the maximum element seen so far.
 '''
 class BruteForce:
     def largestElement(self, nums):

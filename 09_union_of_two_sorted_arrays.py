@@ -1,14 +1,17 @@
 '''
-This code provides two approaches to find the union of two sorted arrays. The first approach is a brute force method that uses a set to store unique elements from both arrays, while the second approach is an optimized method that takes advantage of the fact that the arrays are sorted.
+Title: Union of Two Sorted Arrays
+Description: Given two sorted arrays, return their union as a sorted array with no duplicates.
 
 test Cases:
     # nums1 = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], nums2 = [2, 3, 4, 4, 5, 11, 12] -> [1,2,3,4,5,6,7,8,9,10,11,12]
     # nums1 = [1, 3], nums2 = [2] -> [1,2,3]
-    # nums1 = [0], nums2 = [0] -> [0]
+    # Edge case: nums1 = [0], nums2 = [0] -> [0]
     # nums1 = [1, 2, 3], nums2 = [4, 5, 6] -> [1,2,3,4,5,6]
 Approaches:
-    1. Brute Force: Use a set to store unique elements from both arrays and then convert the set to a sorted list to get the union.
-    2. Optimized: Use two pointers to traverse both arrays simultaneously, adding unique elements to the union list while maintaining the sorted order.
+1. Brute Force:
+    - Store values from both arrays in a set and sort the unique values.
+2. Optimized:
+    - Use two pointers to merge the arrays while adding only unique values.
 '''
 
 

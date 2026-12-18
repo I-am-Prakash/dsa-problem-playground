@@ -8,6 +8,8 @@ test Cases:
     # arr = [4, 5, 6, 7, 0, 1, 2, 3] -> 0
     # arr = [3, 4, 5, 1, 2] -> 1
     # arr = [1, 2, 3, 4] -> 1
+    # Edge case: arr = [1] -> 1
+    # Edge case: arr = [2, 1] -> 1
 
 Approaches:
 1. Linear Scan:

@@ -9,6 +9,7 @@ test Cases:
     # nums = [-1, 1, 1], k = 1 -> 3
     # nums = [10, 5, 2, 7, 1, 9], k = 15 -> 4
     # nums = [1, 2, 3], k = 7 -> 0
+    # Edge case: nums = [], k = 0 -> 0
 
 Approaches:
 1. Brute Force:

@@ -6,7 +6,7 @@ and swapping them whenever they are out of order.
 test Cases:
     # nums = [7, 4, 1, 5, 3] -> [1, 3, 4, 5, 7]
     # nums = [3, 2, 1] -> [1, 2, 3]
-    # nums = [1, 2, 3, 4] -> [1, 2, 3, 4]
+    # Edge case: nums = [1] -> [1]
 
 Approaches:
 1. Bubble Sort:

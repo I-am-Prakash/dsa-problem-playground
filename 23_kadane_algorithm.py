@@ -2,9 +2,9 @@
 Title: Kadane's Algorithm for Maximum Subarray Sum
 Description: Implementation of Kadane's algorithm to find the maximum sum of a contiguous subarray.
 
-test cases:
+test Cases:
     # arr = [-2, 1, -3, 4, -1, 2, 1, -5, 4] -> 6 (subarray: [4, -1, 2, 1])
-    # arr = [1] -> 1 (subarray: [1])
+    # Edge case: arr = [1] -> 1 (subarray: [1])
     # arr = [5, 4, -1, 7, 8] -> 23 (subarray: [5, 4, -1, 7, 8])
 
 Approaches:

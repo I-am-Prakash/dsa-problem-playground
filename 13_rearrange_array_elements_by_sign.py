@@ -1,18 +1,19 @@
 '''
-This code defines two classes, BruteForce and Optimized, 
-which provide methods to rearrange an array of integers such that positive and negative numbers 
-are placed at even and odd indices respectively.
+Title: Rearrange Array Elements by Sign
+Description: Given an equal number of positive and negative values, place positives at even indices and negatives at odd indices.
 
 test Cases:
     # [1, 2, -4, -5] -> [1, -4, 2, -5]
     # [3, -2, 1, -5, 4, -6] -> [3, -2, 1, -5, 4, -6]
     # [1, -1, 2, -2, 3, -3] -> [1, -1, 2, -2, 3, -3]
     # [5, -3, 2, -1, 4, -2] -> [5, -3, 2, -1, 4, -2]
+    # Edge case: [1, -1] -> [1, -1]
 
 Approaches:
-    1. The BruteForce -> Use two separate lists to store positive and negative numbers,
-    and then fills the original array by placing positive numbers at even indices and negative numbers at odd indices.
-    2. The Optimized -> creates a new result list and uses two pointers to place positive numbers at even indices and negative numbers at odd indices in a single pass through the original array.
+1. Brute Force:
+    - Store positive and negative values separately, then merge them into alternating positions.
+2. Optimized:
+    - Use two pointers to place values at alternating positions in a single pass.
 '''
 
 class BruteForce:

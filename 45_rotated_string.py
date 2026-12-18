@@ -7,7 +7,7 @@ Description: Check whether goal can be formed by rotating s some number of posit
 test Cases:
     # s = "abcde", goal = "cdeab" -> True
     # s = "abcde", goal = "abced" -> False
-    # s = "", goal = "" -> True
+    # Edge case: s = "", goal = "" -> True
 
 Approaches:
 1. Try Every Rotation:

@@ -1,21 +1,23 @@
 '''
-This code provides three implementations to find the missing number in an array containing numbers from 0 to N, where one number is missing.
+Title: Find the Missing Number
+Description: Given N distinct numbers from the range 0 to N, return the one missing number.
 
 test Cases:
     # [0,1,2,4] -> 3
     # [3,0,1] -> 2
     # [9,6,4,2,3,5,7,0,1] -> 8
-    # [0] -> 1
+    # Edge case: [0] -> 1
 
 
 Approaches:
-    1. Brute Force : Use a linear search to check for each number from 0 to N if it is present in the array. If a number is not found, return that number as the missing number.
-
-    2. Better Approach : Use a frequency array to count occurrences of each number. The index with a frequency of 0 is the missing number.
-
-    3. Optimized_01 : Use the formula for the sum of the first N natural numbers to find the missing number by subtracting the sum of the array from the expected sum. 
-
-    4. Optimized_02 : Use XOR operation to find the missing number. XOR all numbers from 1 to N and XOR all elements in the array. The result of XORing these two results will give the missing number.
+1. Brute Force:
+    - Check every value from 0 to N with a linear search.
+2. Frequency Array:
+    - Count occurrences and return the index with frequency zero.
+3. Sum Formula:
+    - Subtract the array sum from the expected sum of 0 through N.
+4. XOR:
+    - XOR the range with every array element to leave the missing number.
 '''
 
 class BruteForce:

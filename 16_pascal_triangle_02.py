@@ -1,18 +1,15 @@
 '''
-This code defines a class `PascalTriangle_02` that contains a method `pascalTriangleII` 
-to compute the rth row of Pascal's triangle. 
-
-The method initializes an array `ans` of size `r` with all elements set to 0, 
-then sets the first element to 1. It uses a loop to calculate each subsequent element in the row based on the previous element, using the formula for combinations. Finally, it returns the computed row.
+Title: Pascal Triangle - Row
+Description: Given a row number r, return the rth row of Pascal's Triangle.
 
 test Cases:
     # r = 5 -> [1, 4, 6, 4, 1]
     # r = 4 -> [1, 3, 3, 1]
     # r = 6 -> [1, 5, 10, 10, 5, 1]
-Approach:
-    1. Initialize an array of size r with all elements set to 0.
-    2. Set the first element of the array to 1.
-    3. Use a loop to compute each subsequent element in the row based on the previous element using the formula for combinations.
+    # Edge case: r = 1 -> [1]
+Approaches:
+1. Iterative Row Generation:
+    - Start with 1 and use the previous value to compute each next element in the row.
 '''
 
 class PascalTriangle_02:

@@ -5,7 +5,7 @@ Description: Count pairs (i, j) in an array such that i < j and nums[i] > 2 * nu
 test Cases:
     # nums = [6, 4, 1, 2, 7] -> 4
     # nums = [1, 3, 2, 3, 1] -> 2
-    # nums = [1, 2, 3, 4, 5] -> 0
+    # Edge case: nums = [1, 2, 3, 4, 5] -> 0
 
 Approaches:
 1. Brute Force Approach:

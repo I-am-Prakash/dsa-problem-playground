@@ -7,7 +7,7 @@ Description: Given a sorted array and a target, return an index where the target
 test Cases:
     # nums = [-1, 0, 3, 5, 9, 12], target = 9 -> 4
     # nums = [-1, 0, 3, 5, 9, 12], target = 2 -> -1
-    # nums = [], target = 1 -> -1
+    # Edge case: nums = [], target = 1 -> -1
 
 Approaches:
 1. Iterative Binary Search:

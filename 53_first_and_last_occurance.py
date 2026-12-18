@@ -8,6 +8,7 @@ test Cases:
     # nums = [5, 7, 7, 8, 8, 10], target = 8 -> [3, 4]
     # nums = [5, 7, 7, 8, 8, 10], target = 6 -> [-1, -1]
     # nums = [2, 2, 2], target = 2 -> [0, 2]
+    # Edge case: nums = [], target = 1 -> [-1, -1]
 
 Approaches:
 1. Linear Search:
